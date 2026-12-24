@@ -96,3 +96,5 @@ npm test           # 等价于 node --test tests/
 ## License
 
 MIT
+
+Notes: tested from the code project.
