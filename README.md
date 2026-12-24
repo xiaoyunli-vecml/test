@@ -41,6 +41,14 @@ npm start          # 等价于 python3 -m http.server 8080
 > 游戏使用 ES Modules，直接双击 `index.html` 在部分浏览器里可能受 `file://` 限制；
 > 用本地静态服务器打开最稳妥。
 
+### 中文说明：怎么运行游戏
+
+1. 进入项目目录（例如 `cd test`）。
+2. 启动本地静态服务器：`npm start`，或者直接运行 `python3 -m http.server 8080`。这个游戏没有第三方依赖，所以不需要先执行 `npm install`。
+3. 在浏览器中打开 <http://localhost:8080>，等开始界面出现后点击「开始」即可游玩。
+4. 想换端口的话，把命令里的 `8080` 改成别的数字，再访问对应的 `http://localhost:端口` 即可。
+5. 如果直接双击 `index.html` 打开后页面空白或按键没反应，说明浏览器拦截了 `file://` 下的 ES Modules，改用第 2 步的本地服务器方式即可。
+
 ## 测试
 
 游戏规则与 DOM 分开，所以核心逻辑可以在 Node.js 里直接跑单元测试（需要 Node 18+）：
