@@ -104,3 +104,5 @@ npm test           # 等价于 node --test tests/
 ## License
 
 MIT
+
+ask mode
