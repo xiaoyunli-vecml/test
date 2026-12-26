@@ -1,0 +1,3 @@
+[submodule "lib/another-test"]
+	path = lib/another-test
+	url = https://github.com/xiaoyunli-vecml/another-test.git
